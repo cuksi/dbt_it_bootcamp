@@ -42,8 +42,9 @@ models:
       +materialized: table
     refined:
       +materialized: view
-      +schema: refined
     staging:
       +materialized: view
     marts:
+      +materialized: table
+    modeled:
       +materialized: table

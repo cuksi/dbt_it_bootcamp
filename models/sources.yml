@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    database: workspace
+    schema: dbt_gduric
+    tables:
+      - name: ovo_ne_postoji_samo_primer_za_identifier
+        identifier: raw_dostave
+      - name: raw_kurirske_sluzbe
+      - name: raw_zone_dostave
+      - name: raw_zone_dostave_dodatak
