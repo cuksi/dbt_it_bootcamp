@@ -1,8 +1,4 @@
-{{
-    config(
-        materialized='view'
-    )
-}}
+
 -- Jedan red = jedan region
 {{ config(materialized='view') }}
 

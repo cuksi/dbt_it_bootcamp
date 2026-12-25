@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: fact_dostave
+    description: "Proba da li radi"
+    columns:
+      - name: kasni
+        description: "1 ako je dostava trajala duže nego što služba obećava, inače 0"
+      - name: trajanje_min
+        description: "Koliko je dostava trajala, u minutima"
+      - name: sluzba_key
+        description: "Kurirska služba; spaja se sa dim_kurirska_sluzba.sluzba_key"
+        data_tests:
+          - not_null
+          
+          
+    

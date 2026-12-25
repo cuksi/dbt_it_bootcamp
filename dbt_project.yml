@@ -42,9 +42,14 @@ models:
       +materialized: table
     refined:
       +materialized: view
+      +persist_docs: 
+        relation: true
     staging:
       +materialized: view
     marts:
       +materialized: table
     modeled:
       +materialized: table
+      +persist_docs: 
+        relation: true
+        columns: true

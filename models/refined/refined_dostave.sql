@@ -1,5 +1,5 @@
 -- Zamenite dbt_ime imenom svoje dbt šeme.
-{{config (materialized= 'ephemeral')}}
+{{config (materialized= 'view')}}
 
 SELECT DISTINCT
   delivery_id, courier_id, pickup_datetime, dropoff_datetime, package_count,
