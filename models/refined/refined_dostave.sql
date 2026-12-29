@@ -1,5 +1,8 @@
 -- Zamenite dbt_ime imenom svoje dbt šeme.
-{{config (materialized= 'view')}}
+{{config (
+    materialized= 'table', 
+    post_hook= 'OPTIMIZE {{this}}'
+    )}}
 
 SELECT DISTINCT
   delivery_id, courier_id, pickup_datetime, dropoff_datetime, package_count,

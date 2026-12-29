@@ -1,4 +1,8 @@
 -- Zamenite dbt_ime imenom svoje dbt šeme.
-{{ config(materialized='table') }}
+{{
+    config(
+        materialized='table'
+    )
+}}
 SELECT courier_id, naziv, obecano_vreme_min 
 FROM {{ source('raw', 'raw_kurirske_sluzbe') }}
