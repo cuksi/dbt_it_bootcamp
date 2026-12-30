@@ -101,6 +101,22 @@ models:
         description: 'Prosecna vrednost dostave po zoni, jedinca mere RSD.'
       - name: prosecno_trajanje_min
         description: 'Prosecno trajanje dostave po zoni, jedinica mere min.'
+
+  - name: fact_dnevni_pregled_po_nacinu_placanja
+    columns:
+      - name: datum_key
+        data_tests:
+          - not_null
+      - name: payment_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments: 
+                values: ['1', '2', '3']
+              config: 
+                severity: warn
+          
+        
           
           
     
